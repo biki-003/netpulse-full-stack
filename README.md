@@ -9,10 +9,25 @@ dashboard displays live inventory, filters, and analytics.
 
 ## Dashboard
 
-The screenshots show real application output using **demo data**; your totals depend
+The screenshot shows real application output using **demo data**; your totals depend
 on the records in your database.
 
 ![NetPulse dashboard with device inventory](docs/screenshots/dashboard.png)
+
+## Project stages
+
+| Stage | Focus | Outcome |
+| --- | --- | --- |
+| Hands-on 1 | Network monitoring architecture | Built the layered device API with validation and offline-transition alerts. |
+| Hands-on 2 | Python backend fundamentals | Added repository interfaces, device summaries, and simulated asynchronous probes. |
+| Hands-on 3 | Database integration | Replaced in-memory storage with SQLAlchemy and SQLite, using transactions for device updates and alerts. |
+| Hands-on 4 | Structured logging and tracing | Added structured JSON logs, request IDs, and sensitive-field redaction. |
+| Hands-on 5 | Backend and frontend | Added a React dashboard, device filtering and pagination in the API, and repeatable demo-device seeding. |
+| Hands-on 6 | Device management UI | Added device registration and combined search, status, and type filters in the dashboard. |
+| Hands-on 7 | Advanced SQLite analytics | Added SQL-backed device and alert analytics, visual summaries, and optional demo alerts. |
+
+This repository contains the combined final implementation of stages 1–7.
+Hands-on 8 is a **separate Django application** and is not included here.
 
 ## What it does
 
